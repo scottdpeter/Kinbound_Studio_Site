@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Kinbound Studios">
+  <!-- Transparent-background wordmark (generic, not nautical). Gradient echoes the original logo.
+       NOTE: this uses live <text>. It renders in Montserrat if installed, otherwise Arial Black.
+       Before print / press-kit use, open in Inkscape/Illustrator and "convert text to paths". -->
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#8fe3ea"/>
+      <stop offset="1" stop-color="#2d8fe8"/>
+    </linearGradient>
+  </defs>
+  <text x="320" y="110" text-anchor="middle" font-family="Montserrat, 'Arial Black', sans-serif" font-weight="800" font-size="108" letter-spacing="-2" fill="url(#g)">KINBOUND</text>
+  <text x="320" y="160" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="500" font-size="34" letter-spacing="18" fill="#5a4a3a">STUDIOS</text>
+</svg>

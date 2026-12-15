@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kinbound K mark">
+  <!-- Kinbound "K" stamp: ink tile, paper-colored K, glowing wave beneath (nod to the original logo's waves).
+       Also used as the favicon. Pure paths, so no font is needed. -->
+  <rect width="64" height="64" rx="16" fill="#2a2018"/>
+  <path fill="#f1e7d3" d="M15 10h9v15l14-15h11L33 27l17 19H38L24 31v15h-9z"/>
+  <path d="M8 55c7-6 13-6 20 0s14 6 28-1" fill="none" stroke="#6fd0d8" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
