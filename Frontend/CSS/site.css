@@ -132,6 +132,13 @@ a { color: var(--link); text-underline-offset: 3px; }
 .facts dt { font: 500 12px/27px var(--brand); letter-spacing: .25em; text-transform: uppercase; color: var(--muted); }
 .facts dd { margin: 0; }
 
+/* Game screenshots */
+.shot { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-radius: var(--r-xl); border: 1px solid var(--line); background: #0c1d24; }
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.hero-bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; opacity: .75; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent 5%, #000 85%); mask-image: linear-gradient(90deg, transparent 5%, #000 85%); }
+@media (max-width: 760px) { .hero-bg { opacity: .35; -webkit-mask-image: none; mask-image: none; } }
+.timeline .shot { border-radius: 0; border-width: 0 0 1px; aspect-ratio: 16 / 7; }
+
 /* Gallery */
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
 .gallery figure { margin: 0; } .gallery figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
